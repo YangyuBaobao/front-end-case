@@ -1,0 +1,7 @@
+/* Button component styles */
+.btn {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
